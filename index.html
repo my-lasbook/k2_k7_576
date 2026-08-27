@@ -1,324 +1,404 @@
 <!DOCTYPE html>
 <html lang="ko">
-<head><script>(function(w,i,g){w[g]=w[g]||[];if(typeof w[g].push=='function')w[g].push(i)})
-(window,'GTM-K3QN3TWK','google_tags_first_party');</script><script>(function(w,d,s,l){w[l]=w[l]||[];(function(){w[l].push(arguments);})('set', 'developer_id.dY2E1Nz', true);
-		var f=d.getElementsByTagName(s)[0],
-		j=d.createElement(s);j.async=true;j.src='/gk7x/';
-		f.parentNode.insertBefore(j,f);
-		})(window,document,'script','dataLayer');</script>
+<head>
 <meta charset="UTF-8">
-<title>K2~K7 576권 구성원리 요약 (인쇄용 확대판)</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>K2~K7 576권의 구성 원리 전체 요약 — 확대 인쇄본</title>
 <style>
-  @page { size: A4 landscape; margin: 10mm; }
-  * { box-sizing: border-box; }
-  body {
-    font-family: "Noto Sans KR", "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
-    margin: 0; padding: 0; color: #1a1a2e; font-size: 20px; line-height: 1.5;
+  :root{
+    --ink:#1b1b1f;
+    --sub:#55555f;
+    --line:#c9c9d2;
+    --band:#f2f3f7;
+    --k2:#3f5fa8;
+    --k3c:#2f7d4f;
+    --k4:#a06a1e;
+    --k5:#8a3d6b;
+    --k6:#1f6f7a;
+    --k7:#a03a2e;
   }
-  .page {
-    width: 277mm; min-height: 190mm; padding: 10mm 14mm; margin: 0 auto 8mm auto;
-    page-break-after: always; background: #fff; border: 1px solid #ddd;
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    font-family:"Pretendard","Noto Sans KR","Malgun Gothic","Apple SD Gothic Neo","맑은 고딕",sans-serif;
+    color:var(--ink);
+    background:#e9e9ee;
+    line-height:1.5;
+    -webkit-print-color-adjust:exact;
+    print-color-adjust:exact;
   }
-  .page:last-child { page-break-after: auto; }
-  h1.maintitle {
-    text-align: center; font-size: 46px; font-weight: 900; color: #0d1b4c; margin: 0 0 6px 0;
+  .page{
+    width:297mm;
+    min-height:210mm;
+    margin:10mm auto;
+    background:#fff;
+    padding:14mm 16mm;
+    box-shadow:0 2px 12px rgba(0,0,0,.15);
+    position:relative;
+    display:flex;
+    flex-direction:column;
   }
-  p.subtitle { text-align: center; font-size: 22px; color: #555; margin: 0 0 18px 0; }
-  .section-badge {
-    display: inline-block; background: #0d1b4c; color: #fff; font-weight: 900; font-size: 26px;
-    padding: 6px 20px; border-radius: 10px; margin-bottom: 14px;
-  }
-  .roadmap-label {
-    display: inline-block; background: #eef1fb; border: 2px solid #0d1b4c; color:#0d1b4c;
-    font-weight: 800; font-size: 22px; padding: 6px 18px; border-radius: 8px; margin-bottom: 14px;
-  }
-  .roadmap-row { display: flex; justify-content: space-between; gap: 10px; margin-bottom: 18px; }
-  .roadmap-card {
-    flex: 1; border: 3px solid; border-radius: 14px; padding: 12px 8px; text-align: center;
-    background: #fafbff;
-  }
-  .roadmap-card .icon { font-size: 46px; margin-bottom: 4px; }
-  .roadmap-card .klabel { font-weight: 900; font-size: 22px; margin-bottom: 4px; }
-  .roadmap-card .q { font-weight: 700; font-size: 17px; margin-bottom: 6px; }
-  .roadmap-card .d { font-size: 15px; color: #333; }
-  .k2 { border-color:#3b6fd6; } .k3 { border-color:#3aa15c; } .k4 { border-color:#e08a2b; }
-  .k5 { border-color:#15a3a3; } .k6 { border-color:#7a4fd1; } .k7 { border-color:#1a1a2e; }
-  .arrow { align-self:center; font-size: 30px; color:#888; }
-  .sense-box {
-    border: 2px dashed #999; border-radius: 12px; padding: 14px 20px; margin-top: 6px;
-  }
-  .sense-box .main { font-weight: 800; font-size: 19px; margin-bottom: 10px; }
-  .sense-row { display:flex; justify-content: space-around; font-size: 16px; flex-wrap: wrap; gap:6px;}
-  .sense-row span { white-space: nowrap; }
-
-  .flow-line { font-size: 22px; font-weight: 700; margin: 10px 0 16px 0; }
-  .flow-icons { display:flex; align-items:center; justify-content: space-between; margin-bottom: 20px; flex-wrap: wrap; }
-  .flow-step { text-align:center; flex:1; min-width: 90px; }
-  .flow-step .ic { font-size: 42px; }
-  .flow-step .lb { font-size: 16px; font-weight:700; margin-top:4px; }
-  .flow-arrow { font-size: 26px; color:#888; padding: 0 4px; }
-
-  .areas-desc { font-size: 19px; margin-bottom: 8px; }
-  .areas-row { display:flex; justify-content: space-between; margin-bottom: 18px; flex-wrap: wrap; }
-  .areas-row .a-item { text-align:center; font-size:15px; font-weight:700; flex:1; min-width: 70px; }
-  .areas-row .a-item .ic { font-size: 30px; }
-
-  table.gradetable { width:100%; border-collapse: collapse; margin-top: 8px; }
-  table.gradetable th {
-    background:#0d1b4c; color:#fff; font-size:19px; padding:8px 6px; border:1px solid #0d1b4c;
-  }
-  table.gradetable td {
-    border:1px solid #bbb; vertical-align: top; font-size:16px; padding:8px 8px; background:#f9fafc;
-  }
-  table.gradetable td ul { margin:0; padding-left: 18px; }
-  table.gradetable td ul li { margin-bottom: 4px; }
-
-  .summary-quote {
-    margin-top: 16px; background:#eef6ff; border-left: 6px solid #3b6fd6; padding: 12px 18px;
-    font-size: 19px; font-weight:700; color:#0d1b4c; border-radius: 4px;
+  .pnum{
+    position:absolute; right:16mm; bottom:8mm;
+    font-size:11pt; color:#9a9aa4; letter-spacing:.05em;
   }
 
-  .subject-row { display:flex; gap: 14px; margin-top: 10px; }
-  .subject-col {
-    flex:1; border:2px solid #ddd; border-radius: 12px; padding: 12px 10px; background:#fffaf5;
+  /* ── 표지/제목 ── */
+  h1{
+    font-size:34pt; margin:0 0 4mm; letter-spacing:-.02em; text-align:center;
   }
-  .subject-col .head { text-align:center; font-weight:900; font-size:20px; margin-bottom:6px; }
-  .subject-col .head .ic { font-size: 34px; display:block; }
-  .subject-col ul { font-size:16px; padding-left: 20px; margin:0; }
-  .subject-col ul li { margin-bottom: 6px; }
-
-  .section6-flow { font-size:20px; font-weight:700; margin-bottom: 4px; }
-  .section6-desc { font-size:17px; color:#444; margin-bottom: 14px; }
-
-  .badge5 { background:#0e8a8a; } .badge6 { background:#c96a1f; } .badge7 { background:#2f5fc4; } .badge8 { background:#b5940a; }
-
-  .halfpage { display:flex; gap: 20px; }
-  .halfpage > div { flex:1; }
-
-  .concl-left { font-size:24px; font-weight:900; text-align:center; padding: 30px 10px; }
-  .concl-mid { display:flex; justify-content:space-around; align-items:center; gap:10px; }
-  .concl-mid .c-item { text-align:center; flex:1; }
-  .concl-mid .c-item .ic { font-size:40px; }
-  .concl-mid .c-item .t { font-size:15px; font-weight:700; margin-top:4px; }
-  .concl-mid-arrow { font-size:22px; color:#999; }
-  .concl-right { font-size:18px; line-height:1.7; padding: 10px 6px; }
-  .final-star {
-    margin-top: 18px; background:#fff8e1; border:3px solid #d4a300; border-radius:14px;
-    padding: 16px 22px; font-size:20px; font-weight:800; color:#5a4300; text-align:center;
+  .subtitle{
+    text-align:center; font-size:16pt; color:var(--sub); margin:0 0 10mm;
   }
-  .footnote-list { font-size:15px; color:#333; margin-top:10px; }
+  .sec-head{
+    display:flex; align-items:baseline; gap:5mm;
+    border-bottom:2.5pt solid var(--ink);
+    padding-bottom:3mm; margin:0 0 7mm;
+  }
+  .sec-no{
+    font-size:15pt; font-weight:800; color:#fff; background:var(--ink);
+    padding:1.5mm 4mm; border-radius:2mm;
+  }
+  .sec-title{font-size:26pt; font-weight:800; margin:0;}
+  .sec-lead{font-size:15pt; color:var(--sub); margin-left:auto;}
+
+  /* ── 로드맵 ── */
+  .roadmap{display:grid; grid-template-columns:repeat(6,1fr); gap:5mm; flex:1;}
+  .stage{
+    border:1.5pt solid var(--line); border-top:6pt solid var(--c);
+    border-radius:3mm; padding:5mm 4mm; display:flex; flex-direction:column;
+  }
+  .stage .code{font-size:19pt; font-weight:800; color:var(--c); margin-bottom:1mm;}
+  .stage .icon{font-size:26pt; line-height:1; margin-bottom:3mm;}
+  .stage .q{font-size:15pt; font-weight:700; margin-bottom:4mm; word-break:keep-all;}
+  .stage .d{font-size:13pt; color:var(--sub); word-break:keep-all; margin-top:auto;}
+
+  .senses{
+    margin-top:8mm; background:var(--band); border-radius:3mm; padding:6mm 7mm;
+  }
+  .senses .cap{font-size:16pt; font-weight:700; margin-bottom:4mm;}
+  .senses ul{list-style:none; margin:0; padding:0; display:grid;
+    grid-template-columns:repeat(5,1fr); gap:4mm;}
+  .senses li{font-size:14pt;}
+  .senses b{display:block; font-size:16pt;}
+
+  /* ── 흐름 화살표 ── */
+  .flow{display:flex; align-items:center; flex-wrap:wrap; gap:3mm; margin-bottom:7mm;}
+  .flow .step{
+    border:1.5pt solid var(--line); border-radius:2.5mm; padding:3mm 5mm;
+    font-size:16pt; font-weight:700; background:#fff;
+  }
+  .flow .arw{font-size:16pt; color:#9a9aa4;}
+
+  .note{
+    font-size:15pt; background:var(--band); border-left:5pt solid var(--ink);
+    padding:5mm 6mm; border-radius:0 2mm 2mm 0; word-break:keep-all;
+  }
+
+  /* ── 영역 태그 ── */
+  .tags{display:flex; flex-wrap:wrap; gap:3mm; margin-bottom:7mm;}
+  .tags span{
+    border:1.2pt solid var(--line); border-radius:99px; padding:2.5mm 5mm;
+    font-size:14.5pt; background:#fff;
+  }
+
+  /* ── 학년표 ── */
+  .grades{display:grid; grid-template-columns:repeat(6,1fr); gap:4mm; flex:1;}
+  .grade{border:1.5pt solid var(--line); border-radius:3mm; overflow:hidden; display:flex; flex-direction:column;}
+  .grade h3{
+    margin:0; font-size:18pt; text-align:center; padding:3.5mm 0;
+    background:var(--ink); color:#fff;
+  }
+  .grade ul{margin:0; padding:5mm 4mm 5mm 8mm;}
+  .grade li{font-size:14pt; margin-bottom:3mm; word-break:keep-all;}
+
+  /* ── 교과 5과목 ── */
+  .subjects{display:grid; grid-template-columns:repeat(5,1fr); gap:4mm; flex:1;}
+  .subject{border:1.5pt solid var(--line); border-top:6pt solid var(--c); border-radius:3mm; padding:5mm 4mm;}
+  .subject h3{margin:0 0 4mm; font-size:19pt; color:var(--c);}
+  .subject ul{margin:0; padding-left:6mm;}
+  .subject li{font-size:14.5pt; margin-bottom:3mm; word-break:keep-all;}
+
+  /* ── 연결 ── */
+  .chain{display:flex; flex-wrap:wrap; align-items:center; gap:2.5mm; margin:6mm 0 8mm;}
+  .chain .node{
+    border:1.5pt solid var(--line); border-radius:2.5mm; padding:3.5mm 5mm;
+    font-size:15.5pt; font-weight:700;
+  }
+  .chain .node.big{background:var(--ink); color:#fff; border-color:var(--ink);}
+
+  .concl{display:grid; grid-template-columns:1.1fr 1fr; gap:8mm; flex:1;}
+  .qbox{border:1.5pt solid var(--line); border-radius:3mm; padding:6mm;}
+  .qbox h3{margin:0 0 5mm; font-size:19pt;}
+  .qbox ol{margin:0; padding-left:7mm;}
+  .qbox li{font-size:16pt; margin-bottom:4mm; word-break:keep-all;}
+  .core{background:var(--band); border-radius:3mm; padding:6mm; font-size:16pt; word-break:keep-all;}
+  .core h3{margin:0 0 5mm; font-size:19pt;}
+  .final{
+    margin-top:7mm; border:2.5pt solid var(--ink); border-radius:3mm;
+    padding:6mm; font-size:17pt; font-weight:700; text-align:center; word-break:keep-all;
+  }
+  .body-lead{font-size:16.5pt; margin:0 0 6mm; word-break:keep-all;}
+  .body-lead b{font-size:18pt;}
+
+  @page{ size:A4 landscape; margin:0; }
+  @media print{
+    body{background:#fff;}
+    .page{margin:0; box-shadow:none; page-break-after:always; width:297mm; height:210mm;}
+    .page:last-child{page-break-after:auto;}
+    .noprint{display:none;}
+  }
+  .noprint{
+    max-width:297mm; margin:8mm auto 0; padding:6mm 8mm; background:#fff;
+    border-radius:3mm; font-size:12pt; color:var(--sub); line-height:1.7;
+  }
+  .noprint b{color:var(--ink);}
 </style>
 </head>
 <body>
 
-<!-- PAGE 1: 타이틀 + 전체 로드맵 -->
-<div class="page">
-  <h1 class="maintitle">K2~K7 576권의 구성 원리 전체 요약</h1>
+<!-- 1 -->
+<section class="page">
+  <h1>K2~K7 576권의 구성 원리 전체 요약</h1>
   <p class="subtitle">자연의 비밀을 탐구하는 6단계 로드맵과 학년별 확장 구조</p>
-  <div class="roadmap-label">전체 로드맵</div>
-  <div class="roadmap-row">
-    <div class="roadmap-card k2">
-      <div class="icon">🌌</div><div class="klabel">K2 공간</div>
+
+  <div class="sec-head">
+    <span class="sec-no">전체 로드맵</span>
+    <h2 class="sec-title">K2 → K7 여섯 단계</h2>
+  </div>
+
+  <div class="roadmap">
+    <div class="stage" style="--c:var(--k2)">
+      <div class="icon">🌌</div>
+      <div class="code">K2 공간</div>
       <div class="q">공간은 어떻게 만들어졌을까?</div>
-      <div class="d">우주, 지구, 흙과 물, 바다 등 공간의 탄생과 구조 이해</div>
+      <div class="d">우주, 지구, 흙, 물, 바다 등 공간의 탄생과 구조 이해</div>
     </div>
-    <div class="arrow">→</div>
-    <div class="roadmap-card k3">
-      <div class="icon">🌿🦌</div><div class="klabel">K3 생명체 등장</div>
+    <div class="stage" style="--c:var(--k3c)">
+      <div class="icon">🌳</div>
+      <div class="code">K3 생명체 등장</div>
       <div class="q">생명체는 어떻게 나타났을까?</div>
       <div class="d">식물, 곤충, 동물, 인간 등 생명체의 등장과 다양성 관찰</div>
     </div>
-    <div class="arrow">→</div>
-    <div class="roadmap-card k4">
-      <div class="icon">🍁🐚</div><div class="klabel">K4 형태</div>
+    <div class="stage" style="--c:var(--k4)">
+      <div class="icon">🐚</div>
+      <div class="code">K4 형태</div>
       <div class="q">왜 저렇게 생겼을까?</div>
       <div class="d">생명체의 형태와 이유를 관찰하는 기본 수학</div>
     </div>
-    <div class="arrow">→</div>
-    <div class="roadmap-card k5">
-      <div class="icon">✈️🚄</div><div class="klabel">K5 응용</div>
+    <div class="stage" style="--c:var(--k5)">
+      <div class="icon">✈️</div>
+      <div class="code">K5 응용</div>
       <div class="q">저 모양을 본떠 무엇을 만들 수 있을까?</div>
       <div class="d">자연을 응용하는 수학</div>
     </div>
-    <div class="arrow">→</div>
-    <div class="roadmap-card k6">
-      <div class="icon">🧬🧲</div><div class="klabel">K6 원리</div>
+    <div class="stage" style="--c:var(--k6)">
+      <div class="icon">🧬</div>
+      <div class="code">K6 원리</div>
       <div class="q">저 모양이 유지되려면 어떤 원리가 작동할까?</div>
-      <div class="d">자연의 수학적 원리</div>
+      <div class="d">형태를 유지시키는 힘과 법칙의 이해</div>
     </div>
-    <div class="arrow">→</div>
-    <div class="roadmap-card k7">
-      <div class="icon">🚀🌬️</div><div class="klabel">K7 문명</div>
+    <div class="stage" style="--c:var(--k7)">
+      <div class="icon">🚀</div>
+      <div class="code">K7 문명</div>
       <div class="q">그 원리를 활용해 무엇을 만들 수 있을까?</div>
       <div class="d">기술과 산업으로 연결하는 과학의 응용</div>
     </div>
   </div>
 
-  <div class="sense-box">
-    <div class="main">💡 이 6단계는 눈, 귀, 코, 입, 피부 모든 감각 영역에서 반복 적용됩니다.</div>
-    <div class="sense-row">
-      <span>👁 눈: 왜 저런 모양인가?</span>
-      <span>👂 귀: 왜 저런 소리가 나는가?</span>
-      <span>👃 코: 왜 저런 냄새인가?</span>
-      <span>👅 입: 왜 저런 맛인가?</span>
-      <span>✋ 피부: 왜 저런 촉감인가?</span>
+  <div class="senses">
+    <div class="cap">💡 이 6단계는 눈, 귀, 코, 입, 피부 등 모든 감각 영역에서 반복 적용됩니다.</div>
+    <ul>
+      <li><b>👁 눈</b>왜 저런 모양인가?</li>
+      <li><b>👂 귀</b>왜 저런 소리가 나는가?</li>
+      <li><b>👃 코</b>왜 저런 냄새인가?</li>
+      <li><b>👄 입</b>왜 저런 맛인가?</li>
+      <li><b>🖐 피부</b>왜 저런 촉감인가?</li>
+    </ul>
+  </div>
+  <div class="pnum">1 / 6</div>
+</section>
+
+<!-- 2 -->
+<section class="page">
+  <div class="sec-head">
+    <span class="sec-no">5</span>
+    <h2 class="sec-title">초등학교 책의 구성</h2>
+    <span class="sec-lead">흐름과 반복 영역</span>
+  </div>
+
+  <p class="body-lead"><b>관찰 → 무늬 → 그림 → 숫자와 문자 → 규칙 → 예측</b> 이라는 흐름을 따른다.</p>
+
+  <div class="flow">
+    <span class="step">🔍 관찰</span><span class="arw">→</span>
+    <span class="step">🍂 무늬</span><span class="arw">→</span>
+    <span class="step">🍃 그림</span><span class="arw">→</span>
+    <span class="step">375 ABC 숫자와 문자</span><span class="arw">→</span>
+    <span class="step">✳ 규칙</span><span class="arw">→</span>
+    <span class="step">🔮 예측</span>
+  </div>
+
+  <p class="body-lead">도형, 차원, 수, 연산, 식, 자연의 구조, 보이지 않는 힘과 법칙, 경우의 수, 자료, 관계 등의 영역이 <b>반복되고 심화</b>된다.</p>
+
+  <div class="tags">
+    <span>◻ 도형</span><span>◧ 차원</span><span>1 2 3 수</span><span>🧮 연산</span><span>x+y= 식</span>
+    <span>🌳 자연의 구조</span><span>🧲 보이지 않는 힘과 법칙</span><span>🎲 경우의 수</span><span>📊 자료</span><span>✳ 관계</span><span>…</span>
+  </div>
+
+  <div class="note">
+    초등 단계는 <b>“관찰 – 무늬 – 그림 – 숫자와 문자 – 규칙 – 예측”</b>의 흐름으로,
+    수학적 사고의 기초를 체계적으로 확장합니다.
+  </div>
+  <div class="pnum">2 / 6</div>
+</section>
+
+<!-- 3 -->
+<section class="page">
+  <div class="sec-head">
+    <span class="sec-no">5</span>
+    <h2 class="sec-title">초등학교 학년별 확장 구조</h2>
+    <span class="sec-lead">1학년 → 6학년</span>
+  </div>
+
+  <div class="grades">
+    <div class="grade"><h3>1학년</h3><ul>
+      <li>공간과 위치</li><li>분류와 비교</li><li>도형의 기초</li><li>수 0~20</li><li>덧셈, 뺄셈의 기초</li>
+    </ul></div>
+    <div class="grade"><h3>2학년</h3><ul>
+      <li>도형과 모양</li><li>길이, 시간</li><li>수 100까지</li><li>덧셈, 뺄셈</li><li>곱셈의 기초</li>
+    </ul></div>
+    <div class="grade"><h3>3학년</h3><ul>
+      <li>평면도형 이해</li><li>길이, 무게, 들이</li><li>수 10000까지</li><li>곱셈, 나눗셈</li><li>규칙 찾기</li>
+    </ul></div>
+    <div class="grade"><h3>4학년</h3><ul>
+      <li>각도, 삼각형, 사각형</li><li>분수, 소수</li><li>곱셈, 나눗셈의 확장</li><li>규칙과 대응</li>
+    </ul></div>
+    <div class="grade"><h3>5학년</h3><ul>
+      <li>도형의 성질</li><li>분수의 연산</li><li>약수와 배수</li><li>비와 비율</li><li>평균과 가능성</li>
+    </ul></div>
+    <div class="grade"><h3>6학년</h3><ul>
+      <li>입체도형 이해</li><li>비례식과 비례배분</li><li>원의 성질</li><li>자료의 정리와 해석</li><li>경우의 수와 확률</li>
+    </ul></div>
+  </div>
+  <div class="pnum">3 / 6</div>
+</section>
+
+<!-- 4 -->
+<section class="page">
+  <div class="sec-head">
+    <span class="sec-no">6</span>
+    <h2 class="sec-title">중고등학교 책의 구성</h2>
+    <span class="sec-lead">생물학 → 화학 → 물리학 → 인문학 → 수학</span>
+  </div>
+
+  <p class="body-lead">
+    <b>생명체 관찰 → 형태와 이름 → 힘과 법칙 → 인문학적 통찰 → 수학적 이해</b> 로 발전한다.
+  </p>
+
+  <div class="subjects">
+    <div class="subject" style="--c:var(--k3c)">
+      <h3>🌿 생물학</h3>
+      <ul><li>생명체 관찰</li><li>구조와 기능 이해</li><li>생명의 다양성</li><li>진화와 생태계</li></ul>
+    </div>
+    <div class="subject" style="--c:var(--k4)">
+      <h3>⚗️ 화학</h3>
+      <ul><li>물질의 구성과 변화</li><li>원소와 화합물</li><li>반응과 에너지</li><li>생명과 화학의 관계</li></ul>
+    </div>
+    <div class="subject" style="--c:var(--k6)">
+      <h3>⚛️ 물리학</h3>
+      <ul><li>힘과 운동</li><li>에너지와 파동</li><li>전기와 자기</li><li>우주와 물질의 법칙</li></ul>
+    </div>
+    <div class="subject" style="--c:var(--k5)">
+      <h3>📖 인문학</h3>
+      <ul><li>인간과 역사</li><li>철학과 가치</li><li>문학과 예술</li><li>인문학적 통찰과 공감</li></ul>
+    </div>
+    <div class="subject" style="--c:var(--k2)">
+      <h3>∑ 수학</h3>
+      <ul><li>수학적 구조 이해</li><li>추상화와 모델링</li><li>논리적 사고</li><li>예측과 문제 해결</li></ul>
     </div>
   </div>
+
+  <div class="note" style="margin-top:7mm;">
+    중고등 단계는 <b>자연과 인간을 포괄적으로 이해</b>하고, <b>수학적 사고로 통합</b>하는 단계입니다.
+  </div>
+  <div class="pnum">4 / 6</div>
+</section>
+
+<!-- 5 -->
+<section class="page">
+  <div class="sec-head">
+    <span class="sec-no">7</span>
+    <h2 class="sec-title">전체 교과의 연결</h2>
+    <span class="sec-lead">유아 → 초등 → 중고등</span>
+  </div>
+
+  <p class="body-lead">
+    <b>유아(K계열) → 초등(G1~G6) → 중고등(G7~G12)</b> 전체가 하나의 흐름으로 연결된다.
+  </p>
+
+  <div class="chain">
+    <span class="node big">👧 유아 (K계열)</span><span class="arw">→</span>
+    <span class="node big">🏫 초등 (G1–G6)</span><span class="arw">→</span>
+    <span class="node big">🏛 중고등 (G7–G12)</span>
+  </div>
+
+  <div class="chain">
+    <span class="node">🌿 자연 관찰</span><span class="arw">→</span>
+    <span class="node">🌀 무늬 발견</span><span class="arw">→</span>
+    <span class="node">⠿ 패턴 이해</span><span class="arw">→</span>
+    <span class="node">📦 구조 파악</span><span class="arw">→</span>
+    <span class="node">⚛ 원리 발견</span><span class="arw">→</span>
+    <span class="node">📖 인문학적 통찰</span><span class="arw">→</span>
+    <span class="node">🚀 예측과 응용</span>
+  </div>
+
+  <div class="note">
+    전체 교과는 <b>“자연 관찰 → 무늬 발견 → 패턴 이해 → 구조 파악 → 원리 발견 → 인문학적 통찰 → 예측과 응용”</b>
+    이라는 하나의 구조를 가진다.
+  </div>
+  <div class="pnum">5 / 6</div>
+</section>
+
+<!-- 6 -->
+<section class="page">
+  <div class="sec-head">
+    <span class="sec-no">8</span>
+    <h2 class="sec-title">결론</h2>
+    <span class="sec-lead">이 책은 문제풀이 중심 교재가 아니다.</span>
+  </div>
+
+  <div class="concl">
+    <div class="qbox">
+      <h3>아이가 스스로 던지는 네 가지 질문</h3>
+      <ol>
+        <li>🌿 왜 저렇게 생겼을까?</li>
+        <li>💡 무엇을 만들 수 있을까?</li>
+        <li>🔍 어떤 원리가 작동할까?</li>
+        <li>⚙️ 그 원리를 어디에 활용할 수 있을까?</li>
+      </ol>
+    </div>
+    <div class="core">
+      <h3>⭐ 이 책의 핵심 구성</h3>
+      자연 관찰에서 시작하여 무늬와 패턴을 찾고,
+      구조와 원리를 이해한 뒤, 인문학적 통찰을 바탕으로
+      예측과 응용까지 나아가게 하는 것이
+      이 책의 핵심 구성이다.
+    </div>
+  </div>
+
+  <div class="final">
+    ⭐ K2~K7 576권은 아이들이 자연의 비밀을 탐구하며,<br>
+    수학적 사고력과 인문학적 통찰력을 함께 키워가는 <b>융합적 학습 시스템</b>입니다.
+  </div>
+  <div class="pnum">6 / 6</div>
+</section>
+
+<div class="noprint">
+  <b>인쇄 방법</b> — 브라우저에서 이 파일을 열고 <b>Ctrl/⌘ + P</b> → 용지 <b>A4 가로</b>, 배율 <b>100%</b>,
+  <b>‘배경 그래픽’ 체크</b> 후 인쇄하세요. 총 6장이 나옵니다.
+  더 크게 보시려면 용지를 <b>A3</b>로 바꾸고 배율을 ‘용지에 맞춤’으로 두시면 됩니다.
+  (이 안내문은 인쇄되지 않습니다.)
 </div>
 
-<!-- PAGE 2: [5] 초등학교 책의 구성 -->
-<div class="page">
-  <div class="section-badge badge5">[5] 초등학교 책의 구성</div>
-
-  <div class="flow-line">"관찰 → 무늬 → 그림 → 숫자와 문자 → 규칙 → 예측" 이라는 흐름을 따른다.</div>
-  <div class="flow-icons">
-    <div class="flow-step"><div class="ic">🔍</div><div class="lb">관찰</div></div>
-    <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="ic">🍃</div><div class="lb">무늬</div></div>
-    <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="ic">🍁</div><div class="lb">그림</div></div>
-    <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="ic">🔢</div><div class="lb">숫자와 문자</div></div>
-    <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="ic">🕸️</div><div class="lb">규칙</div></div>
-    <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="ic">🔮</div><div class="lb">예측</div></div>
-  </div>
-
-  <div class="areas-desc">도형, 차원, 수, 연산, 식, 자연의 구조, 보이지 않는 힘과 법칙, 경우의 수, 자료, 관계 등의 영역이 반복되고 심화된다.</div>
-  <div class="areas-row">
-    <div class="a-item"><div class="ic">📐</div>도형</div>
-    <div class="a-item"><div class="ic">🧊</div>차원</div>
-    <div class="a-item"><div class="ic">🔢</div>수</div>
-    <div class="a-item"><div class="ic">🖩</div>연산</div>
-    <div class="a-item"><div class="ic">🧮</div>식(x+y=)</div>
-    <div class="a-item"><div class="ic">🌳</div>자연의 구조</div>
-    <div class="a-item"><div class="ic">🧲</div>보이지 않는 힘과 법칙</div>
-    <div class="a-item"><div class="ic">🎲</div>경우의 수</div>
-    <div class="a-item"><div class="ic">📊</div>자료</div>
-    <div class="a-item"><div class="ic">🔗</div>관계</div>
-  </div>
-
-  <table class="gradetable">
-    <tr>
-      <th>1학년</th><th>2학년</th><th>3학년</th><th>4학년</th><th>5학년</th><th>6학년</th>
-    </tr>
-    <tr>
-      <td><ul><li>공간과 위치</li><li>분류와 비교</li><li>도형의 기초</li><li>수 0~20</li><li>덧셈, 뺄셈의 기초</li></ul></td>
-      <td><ul><li>도형과 모양</li><li>길이, 시간</li><li>수 100까지</li><li>덧셈, 뺄셈</li><li>곱셈의 기초</li></ul></td>
-      <td><ul><li>평면도형 이해</li><li>길이, 무게, 들이</li><li>수 10000까지</li><li>곱셈, 나눗셈</li><li>규칙 찾기</li></ul></td>
-      <td><ul><li>각도, 삼각형, 사각형</li><li>분수, 소수</li><li>곱셈, 나눗셈의 확장</li><li>규칙과 대응</li></ul></td>
-      <td><ul><li>도형의 성질</li><li>분수의 연산</li><li>약수와 배수</li><li>비와 비율</li><li>평균과 가능성</li></ul></td>
-      <td><ul><li>입체도형 이해</li><li>비례식, 비례배분</li><li>원의 성질</li><li>자료의 정리와 해석</li><li>경우의 수와 확률</li></ul></td>
-    </tr>
-  </table>
-
-  <div class="summary-quote">초등 단계는 "관찰 → 무늬 → 그림 → 숫자와 문자 → 규칙 → 예측"의 흐름으로, 수학적 사고의 기초를 체계적으로 확장합니다.</div>
-</div>
-
-<!-- PAGE 3: [6] 중고등학교 책의 구성 -->
-<div class="page">
-  <div class="section-badge badge6">[6] 중고등학교 책의 구성</div>
-  <div class="section6-flow">생물학 → 화학 → 물리학 → 인문학 → 수학 이라는 흐름으로 이어진다.</div>
-  <div class="section6-desc">생명체 관찰 → 형태와 이름 → 힘과 법칙 → 인문학적 통찰 → 수학적 이해 로 발전한다.</div>
-
-  <div class="subject-row">
-    <div class="subject-col">
-      <div class="head"><span class="ic">🌿</span>생물학</div>
-      <ul>
-        <li>생명체 관찰</li><li>구조와 기능 이해</li><li>생명의 다양성</li><li>진화와 생태계</li>
-      </ul>
-    </div>
-    <div class="subject-col">
-      <div class="head"><span class="ic">🧪</span>화학</div>
-      <ul>
-        <li>물질의 구성과 변화</li><li>원소와 화합물</li><li>반응과 에너지</li><li>생명과 화학의 관계</li>
-      </ul>
-    </div>
-    <div class="subject-col">
-      <div class="head"><span class="ic">⚛️</span>물리학</div>
-      <ul>
-        <li>힘과 운동</li><li>에너지와 파동</li><li>전기와 자기</li><li>우주와 물질의 법칙</li>
-      </ul>
-    </div>
-    <div class="subject-col">
-      <div class="head"><span class="ic">📖</span>인문학</div>
-      <ul>
-        <li>인간과 역사</li><li>철학과 가치</li><li>문학과 예술</li><li>인문학적 통찰과 공감</li>
-      </ul>
-    </div>
-    <div class="subject-col">
-      <div class="head"><span class="ic">∑</span>수학</div>
-      <ul>
-        <li>수학적 구조 이해</li><li>추상화와 모델링</li><li>논리적 사고</li><li>예측과 문제 해결</li>
-      </ul>
-    </div>
-  </div>
-
-  <div class="summary-quote">중고등 단계는 자연과 인간을 포괄적으로 이해하고, 수학적 사고로 통합하는 단계입니다.</div>
-</div>
-
-<!-- PAGE 4: [7] 전체 교과의 연결 -->
-<div class="page">
-  <div class="section-badge badge7">[7] 전체 교과의 연결</div>
-  <div class="flow-line">유아(K계열) → 초등(G1~G6) → 중고등(G7~G12) — 전체가 하나의 흐름으로 연결된다.</div>
-  <div class="flow-icons">
-    <div class="flow-step"><div class="ic">👶🏫</div><div class="lb">유아(K계열)</div></div>
-    <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="ic">🏫</div><div class="lb">초등(G1~G6)</div></div>
-    <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="ic">🏛️</div><div class="lb">중고등(G7~G12)</div></div>
-  </div>
-  <div class="flow-line" style="margin-top:20px;">자연 관찰 → 무늬 발견 → 패턴 이해 → 구조 파악 → 원리 발견 → 인문학적 통찰 → 예측과 응용</div>
-  <div class="flow-icons">
-    <div class="flow-step"><div class="ic">🍃</div><div class="lb">자연 관찰</div></div>
-    <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="ic">🖐️</div><div class="lb">무늬 발견</div></div>
-    <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="ic">⚫⚪</div><div class="lb">패턴 이해</div></div>
-    <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="ic">🧊</div><div class="lb">구조 파악</div></div>
-    <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="ic">⚛️</div><div class="lb">원리 발견</div></div>
-    <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="ic">📚</div><div class="lb">인문학적 통찰</div></div>
-    <div class="flow-arrow">→</div>
-    <div class="flow-step"><div class="ic">🚀</div><div class="lb">예측과 응용</div></div>
-  </div>
-
-  <div class="summary-quote">전체 교과는 "자연 관찰 → 무늬 발견 → 패턴 이해 → 구조 파악 → 원리 발견 → 인문학적 통찰 → 예측과 응용" 이라는 하나의 구조를 가진다.</div>
-</div>
-
-<!-- PAGE 5: [8] 결론 -->
-<div class="page">
-  <div class="section-badge badge8">[8] 결론</div>
-  <div class="halfpage">
-    <div style="flex:0.8;">
-      <div class="concl-left">이 책은<br>문제풀이 중심<br>교재가 아니다.</div>
-    </div>
-    <div style="flex:2.2;">
-      <div class="concl-mid">
-        <div class="c-item"><div class="ic">🍁</div><div class="t">왜 저렇게<br>생겼을까?</div></div>
-        <div class="concl-mid-arrow">→</div>
-        <div class="c-item"><div class="ic">💡</div><div class="t">무엇을<br>만들 수 있을까?</div></div>
-        <div class="concl-mid-arrow">→</div>
-        <div class="c-item"><div class="ic">🔍</div><div class="t">어떤 원리가<br>작동할까?</div></div>
-        <div class="concl-mid-arrow">→</div>
-        <div class="c-item"><div class="ic">⚙️</div><div class="t">그 원리를<br>어디에 활용할<br>수 있을까?</div></div>
-      </div>
-    </div>
-    <div style="flex:1.6;">
-      <div class="concl-right">
-        자연 관찰에서 시작하여 무늬와 패턴을 찾고, 구조와 원리를 이해한 뒤, 인문학적 통찰을 바탕으로 예측과 응용까지 나아가게 하는 것이 이 책의 핵심 구성이다.
-      </div>
-    </div>
-  </div>
-
-  <div class="final-star">
-    ★ K2~K7 576권은 아이들이 자연의 비밀을 탐구하며, 수학적 사고력과 인문학적 통찰력을 함께 키워가는 융합적 학습 시스템입니다.
-  </div>
-</div>
-
-<script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/v4513226cdae34746b4dedf0b4dfa099e1781791509496" integrity="sha512-ZE9pZaUXND66v380QUtch/5sE9tPFh2zg45pR2PB0CVkCtOREv2AJKkSidISWkysEuQ0EH8faUU5du78bx87UQ==" data-cf-beacon='{"version":"2024.11.0","token":"4edd5f8ec12a48cfa682ab8261b80a79"}' crossorigin="anonymous"></script>
 </body>
 </html>
